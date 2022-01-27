@@ -1,5 +1,3 @@
-Welcome to the GAMMA wiki!
-
 ## What is GAMMA?
 GAMMA (Game and Monster Management Application) is an open source C#.NET application for use by players and dungeon masters for Dungeons and Dragons Fifth Edition. It provides relevant tools to enter and use data for creatures, items, spells, characters, and more in order to help streamline the gameplay process, allowing users to spend less time checking rules and calculations and more time engaged with the roleplay.
 
