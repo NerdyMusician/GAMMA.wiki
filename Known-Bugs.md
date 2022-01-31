@@ -1,0 +1,1 @@
+* **Sourcebook Dropdown** - after adding a new sourcebook to the data, other areas that use the Sourcebook dropdown didn't have the list of available options update until application restart
