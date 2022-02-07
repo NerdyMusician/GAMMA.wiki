@@ -1,5 +1,3 @@
-This is a list of features I plan to implement in future releases of GAMMA, in no particular order. Some features here may not be implemented at all, but I wanted to use this space as somewhat of a digital whiteboard to float ideas out there.
-
 ## Upcoming Features
 Features that have been coded but are not yet released.
 * **Horde Mechanics** - the ability to mark a creature as a horde, which multiplies the hit dice rolled by the amount of creatures in that horde. This also would multiply the amount of attacks that it makes when striking against a target. As a creature's hit points decrease, the number of implied creatures goes down with it, in line with the current Status system (Fine, Bruised, Bloodied, Wounded, Dead)
