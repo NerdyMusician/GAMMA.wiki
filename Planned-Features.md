@@ -1,12 +1,15 @@
 This is a list of features I plan to implement in future releases of GAMMA, in no particular order. Some features here may not be implemented at all, but I wanted to use this space as somewhat of a digital whiteboard to float ideas out there.
+
+## Upcoming Features
+Features that have been coded but are not yet released.
 * **Horde Mechanics** - the ability to mark a creature as a horde, which multiplies the hit dice rolled by the amount of creatures in that horde. This also would multiply the amount of attacks that it makes when striking against a target. As a creature's hit points decrease, the number of implied creatures goes down with it, in line with the current Status system (Fine, Bruised, Bloodied, Wounded, Dead)
 * **Creature Exhaustion** - creatures can currently be marked for a variety of other statuses, but exhaustion originally was not included because I'd rarely have a creature in-use long enough for it to matter, but spells such as Sickening Radiance (Xanathar's Guide To Everything) inflict levels of exhaustion upon its targets, and so I must reconsider
 * **Editable Haggling** - when stores / shopping were implemented in 1.23.00, I set the rate at which shops would buy items from adventurers' gear at 60%, since that's what I wanted for my campaigns and GAMMA hadn't gone public yet. Since then, other DM users have requested the ability to set different rates for the buying and selling percentages, so that they can better roleplay for towns that might be having sales or shortages.
 * **Volume Settings Saving** - Current the volume sliders for Music, SFX, and System sounds all reset to a default value at application start, and should be saved upon application exit along with the rest of the settings.
 * **Customizable Web Interactions** - GAMMA utilizes the Selenium WebDriver package in order to drive an automated Chrome browser window for its interactions with Roll20. I would like to break this out into a more end-user customizable system so that they can alter the outputs if needed or even build steps to interact with sites other than Roll20.
-* **Damage Proclivity Collections** - Currently, damage proclivities (resistances, vulnerabilities, immunities) for creatures are each stored as individual strings for each damage type on a creature, and it would be a lot more efficient data-wise to instead create a collection for each and have damage types added to those as needed. This should drastically reduce the amount of text saved to the Creatures.xml save file.
-* **Minion Initiative Rolling** - Creatures under the Minions collection for a player character currently do not have an initiative button available like what would be found under the Campaigns section. However, a Dexterity check is the same result, so I am unsure if this button will be added.
-* **Homebrew Enabled Toggle** - I intend to add a checkbox setting under the Gameplay tab for whether or not the homebrew functions for GAMMA should be displayed, such as Fishing and Crafting Components.
+
+## Pending Features
+Features that are still under consideration or in active development.
 * **Creature Model Modifier Save Data** - Since saving throw and skill modifiers are typically calculated on the fly, I am looking into whether or not there would be issues while using GAMMA on startup if these values were no longer saved to XML.
 * **Add Attack Ability from Weapon** - Since weapon damage stats and traits have been added in the Items repository, there should be an option from either your equipment or inventory screen to generate a simple attack ability entry from that weapon for your character.
 * **Alternate Size String** - Since screen space is at somewhat of a premium in the Campaigns view, I am considering having a toggle to show a shorthand version for creature sizing (Tiny > XS, Huge > XL, etc)
@@ -16,3 +19,9 @@ This is a list of features I plan to implement in future releases of GAMMA, in n
 * **Player Loot Output** - in the event of a player death, allow them to export their carried items as a loot list similar to the Campaign Gameplay version so that it can be easily imported by another player
 * **Insta-kill Creature** - add a right-click option to a creature portrait in Campaign Gameplay that lets you zero out HP, beneficial for high health creatures
 * **Total Pass/Fail Count** - when a player makes a death saving throw, it would be helpful to also output the current total for passes and fails (mostly for copying to Roll20 so I as the DM can see)
+* **Damage Proclivity Collections** - Currently, damage proclivities (resistances, vulnerabilities, immunities) for creatures are each stored as individual strings for each damage type on a creature, and it would be a lot more efficient data-wise to instead create a collection for each and have damage types added to those as needed. This should drastically reduce the amount of text saved to the Creatures.xml save file.
+
+## Shelved Features
+Features that as of now are not planned to be implemented unless user interest provokes reconsideration.
+* **Minion Initiative Rolling** - Creatures under the Minions collection for a player character currently do not have an initiative button available like what would be found under the Campaigns section. However, a Dexterity check is the same result, so I am unsure if this button will be added.
+* **Homebrew Enabled Toggle** - I intend to add a checkbox setting under the Gameplay tab for whether or not the homebrew functions for GAMMA should be displayed, such as Fishing and Crafting Components.
