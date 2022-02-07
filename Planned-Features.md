@@ -23,5 +23,5 @@ Features that are still under consideration or in active development.
 
 ## Shelved Features
 Features that as of now are not planned to be implemented unless user interest provokes reconsideration.
-* **Minion Initiative Rolling** - Creatures under the Minions collection for a player character currently do not have an initiative button available like what would be found under the Campaigns section. However, a Dexterity check is the same result, so I am unsure if this button will be added.
-* **Homebrew Enabled Toggle** - I intend to add a checkbox setting under the Gameplay tab for whether or not the homebrew functions for GAMMA should be displayed, such as Fishing and Crafting Components.
+* **Minion Initiative Rolling** - Creatures under the Minions collection for a player character currently do not have an initiative button available like what would be found under the Campaigns section. However, a Dexterity check is the same result, so I am unsure if this button will be added. [SHELVED] There are too few instances where a minion is required to roll initiative to make it a separate button that would require UI rework.
+* **Homebrew Enabled Toggle** - I intend to add a checkbox setting under the Gameplay tab for whether or not the homebrew functions for GAMMA should be displayed, such as Fishing and Crafting Components. [SHELVED] It would be messy to incorporate across the Items and Characters sections without rework that ultimately isn't worth it, if you don't wanna use the homebrew stuff, don't
